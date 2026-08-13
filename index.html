@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Game with AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>♟ Chess Game with AI ♟</h1>
+            <div class="controls">
+                <div class="difficulty-selector">
+                    <label for="difficulty">AI Difficulty:</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <button id="newGameBtn" class="btn">New Game</button>
+                <button id="undoBtn" class="btn">Undo</button>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="status" id="status">Loading...</div>
+            <div class="captures">
+                <div class="captures-white">
+                    <h3>Captured (Black)</h3>
+                    <div id="capturedBlack"></div>
+                </div>
+                <div class="captures-black">
+                    <h3>Captured (White)</h3>
+                    <div id="capturedWhite"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="board-container">
+            <div class="board" id="board"></div>
+        </div>
+
+        <div class="move-history">
+            <h3>Move History</h3>
+            <div id="moveHistory" class="history-list"></div>
+        </div>
+    </div>
+
+    <script src="chess.js"></script>
+    <script src="ai.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
